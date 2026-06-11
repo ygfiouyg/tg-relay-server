@@ -1,0 +1,16 @@
+{
+  "name": "deltaai-tg-relay",
+  "version": "1.0.0",
+  "description": "Relay server: Telegram Webhook → DeltaAI HF Space → Telegram",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

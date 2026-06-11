@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: deltaai-tg-relay
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: HF_SPACE_URL
+        value: https://kopabdo-deltaai-telegram-bot.hf.space
+      - key: DEFAULT_MODEL
+        value: deepseek-v3
